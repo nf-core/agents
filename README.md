@@ -22,6 +22,7 @@ Adding or editing files in this repository requires approval from an nf-core cor
 
 - [`resources/pipeline/AGENTS.md`](resources/pipeline/AGENTS.md): main agent context file containing instructions for the nf-core pipeline template.
 - [`resources/skills/migrating-nf-core-utils/`](resources/skills/migrating-nf-core-utils/SKILL.md): migrate vendored pipeline utilities to the nf-core-utils Nextflow plugin, update plugin pins and diagnose plugin function errors.
+- [`resources/skills/focused-pipeline-changes/`](resources/skills/focused-pipeline-changes/SKILL.md): keep pipeline edits small and verified, and catch Nextflow and nf-test failures that report success.
 
 ## Using skills
 
